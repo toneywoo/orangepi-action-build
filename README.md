@@ -30,7 +30,7 @@ COMPRESS_OUTPUTIMAGE=sha,gpg,img  ext
 
 ### 镜像文件的尺寸
 ```
-#file:configuration.sh
+#file:orange-build/scripts/configuration.sh（上游脚本）
 # Let's set default data if not defined in board configuration above
 [[ -z $OFFSET ]] && OFFSET=4 # offset to 1st partition (we use 4MiB boundaries by default)
 
@@ -78,7 +78,7 @@ prepare_partitions()
 将uboot的bin写入镜像
 
 ## 编译镜像时 初始化用户密码和账户
-在 orange-build\scripts\configuration.sh中,把几个变量在编译前设置成你自己想要的账户和密码了.
+在 orange-build\scripts\configuration.sh中（该文件位于编译时 clone 的上游 orangepi-build 仓库，本仓库不再附带）,把几个变量在编译前设置成你自己想要的账户和密码了.
 ```
 [[ -z $ROOTPWD ]] && ROOTPWD="orangepi" # Must be changed @first login
 [[ -z $OPI_USERNAME ]] && OPI_USERNAME="orangepi" 
@@ -133,3 +133,9 @@ if test "${bootlogo}" = "true"; then setenv consoleargs "bootsplash.bootfile=boo
 function boot_logo ()
 
 ```
+
+## 许可
+
+本仓库中由 toneywoo 享有著作权的原创脚本、工作流与文档，自 2026-12-22 起依 **AI Copyleft Public License 0.1（草案）** 发布，全文见 [`LICENSE`](LICENSE)（中文文本为准，英文参考译本见 [`LICENSE.en.md`](LICENSE.en.md)）。
+
+本协议不溯及既往（第 2.5 条）。`docs/` 目录下的厂商数据手册、用户手册与原理图，以及编译时从上游拉取的 Armbian / orangepi-build 构建脚本，版权归各自权利人所有，不在本协议授予范围内。
