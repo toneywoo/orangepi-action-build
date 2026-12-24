@@ -138,4 +138,4 @@ function boot_logo ()
 
 本仓库中由 toneywoo 享有著作权的原创脚本、工作流与文档，自 2026-12-25 起依 **AI Copyleft Public License 0.3（草案）** 发布，全文见 [`LICENSE.zh.md`](LICENSE.zh.md)（中文文本为授权文本，英文对照见 [`LICENSE.en.md`](LICENSE.en.md)）。
 
-此前依 0.1 草案发布的版本仍按原版本授权；本协议不溯及既往（第 2.5 条）。`docs/` 目录下的厂商数据手册、用户手册与原理图，以及编译时从上游拉取的 Armbian / orangepi-build 构建脚本，版权归各自权利人所有，不在本协议授予范围内。
+`docs/` 目录下的厂商数据手册、用户手册与原理图，以及编译时从上游拉取的 Armbian / orangepi-build 构建脚本，版权归各自权利人所有，不在本协议授予范围内。
